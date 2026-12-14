@@ -1,0 +1,27 @@
+{
+ "address": "0x407956016ae68cb36bfba42ce569b6df13f66cd5",
+ "label": "hop2",
+ "scan_from_block": 97893839,
+ "nonce_at_start": 0,
+ "nonce_now": 1,
+ "txs": [
+  {
+   "tx": "0x196d3fc49c3201599e96059c5a9d59c8d55a3dcfa5cd3e5d00fdb34275e5b851",
+   "bn": 97898316,
+   "ts": 1778608326,
+   "nonce": 0,
+   "to": "0x55d398326f99059ff775485246999027b3197955",
+   "value_bnb": 0.0,
+   "selector": "0xa9059cbb",
+   "status": 1,
+   "erc20": [
+    {
+     "token": "0x55d398326f99059ff775485246999027b3197955",
+     "from": "0x407956016ae68cb36bfba42ce569b6df13f66cd5",
+     "to": "0xe647b0db71985b26a1562be585bf270ea4023b10",
+     "value": "769000000000000000000"
+    }
+   ]
+  }
+ ]
+}
