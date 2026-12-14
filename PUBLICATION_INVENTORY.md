@@ -2,10 +2,10 @@
 
 This is a partial public release, not a complete copy of the investigation. The accompanying CSV inventories the original workspace by relative path, byte count and original Git blob identifier; it distinguishes published files from pending and link-only materials. It is not a SHA-256 verification of the public tree. The source evidence manifest records the original investigation's SHA-256 values and provenance; edited public reports have different hashes. Do not interpret a listed source as already bundled.
 
-Original-workspace file status (updated after evidence batch 4):
-- pending_public_source_review_and_transfer: 286
+Original-workspace file status (updated after evidence batch 5):
+- pending_public_source_review_and_transfer: 282
 - published_edited_or_normalised: 18
-- published_identical_git_blob: 68
+- published_identical_git_blob: 72
 - replaced_by_public_readme: 1
 - external_link_or_private_archive_review: 49
 - historical_hypothesis_review_pending: 2
@@ -19,3 +19,5 @@ Batch 2 adds 4 public on-chain second-hop transaction evidence JSON files, prese
 Batch 3 adds 4 public on-chain second-hop transaction evidence JSON files, preserving original Git blob identifiers.
 
 Batch 4 adds 4 public on-chain second-hop transaction evidence JSON files, preserving original Git blob identifiers.
+
+Batch 5 adds 4 public on-chain second-hop transaction evidence JSON files, preserving original Git blob identifiers.
