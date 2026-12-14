@@ -1,0 +1,13 @@
+# Publication inventory
+
+This is a partial public release, not a complete copy of the investigation. The accompanying CSV inventories the original workspace by relative path, byte count and original Git blob identifier; it distinguishes published files from pending and link-only materials. It is not a SHA-256 verification of the public tree. The source evidence manifest records the original investigation's SHA-256 values and provenance; edited public reports have different hashes. Do not interpret a listed source as already bundled.
+
+Counts before adding this inventory and outstanding questions:
+- pending_public_source_review_and_transfer: 302
+- published_edited_or_normalised: 18
+- published_identical_git_blob: 52
+- replaced_by_public_readme: 1
+- external_link_or_private_archive_review: 49
+- historical_hypothesis_review_pending: 2
+
+Large custody-context evidence exceeded the connector request limit. Other raw evidence and historical copies remain to be transferred. All findings remain subject to the third-pass corrections and evidence limitations. No private repository history or private communications are included.

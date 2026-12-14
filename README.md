@@ -13,3 +13,7 @@ Independent public-source investigation of Yieldable's BNB Smart Chain smart con
 - [Original sources and attribution](SOURCES.md)
 
 Public-source research, not an official Yieldable publication. Findings concern recorded addresses and transactions, not identities, intent, legal liability, or settlement acceptance. Both favorable and adverse evidence are relevant. Researchers and operators are invited to submit reproducible findings, missing evidence and sourced corrections through [Issues](https://github.com/UNI-ASYNC/UNI-ASYNC-yieldable-independent-research/issues). No signing or broadcasting transactions is required.
+
+## Research materials
+
+The main reports, transaction and vault ledgers, public wallet registry, contract-control tables and all 29 investigation scripts are present. Selected raw chain evidence is also included. [Outstanding questions](research/OUTSTANDING_QUESTIONS.md) lists gaps for further investigation. [Publication inventory](PUBLICATION_INVENTORY.md) and [file-level status](PUBLICATION_INVENTORY.csv) identify evidence and historical material still awaiting transfer or review. [Original source evidence manifest](research/SOURCE_EVIDENCE_MANIFEST.csv) provides source provenance and original hashes; it does not certify completeness of the public repository.
