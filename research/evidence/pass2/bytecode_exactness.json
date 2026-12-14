@@ -1,0 +1,122 @@
+[
+ {
+  "contract_dir": "VaultImpl_56974764_0x05db092f0f543a6638455d3180bd481f44cee942",
+  "address": "0x05db092f0f543a6638455d3180bd481f44cee942",
+  "byte_exact_with_immutables": true,
+  "executable_identical_metadata_differs": false,
+  "immutable_values_equal_own_address": true,
+  "sourcify": "exact_match"
+ },
+ {
+  "contract_dir": "VaultImpl_58232149_0x519acfb502f3c6f2617cd945247de0aa7d9045e5",
+  "address": "0x519acfb502f3c6f2617cd945247de0aa7d9045e5",
+  "byte_exact_with_immutables": true,
+  "executable_identical_metadata_differs": false,
+  "immutable_values_equal_own_address": true,
+  "sourcify": "exact_match"
+ },
+ {
+  "contract_dir": "VaultImpl_58293944_0xd976ad71ff8012fba854c872fcec03f0b4d4c759",
+  "address": "0xd976ad71ff8012fba854c872fcec03f0b4d4c759",
+  "byte_exact_with_immutables": true,
+  "executable_identical_metadata_differs": false,
+  "immutable_values_equal_own_address": true,
+  "sourcify": "exact_match"
+ },
+ {
+  "contract_dir": "VaultImpl_58921941_0xf7e26ebff43049dd48b0529904dbd099ec9ae2b0",
+  "address": "0xf7e26ebff43049dd48b0529904dbd099ec9ae2b0",
+  "byte_exact_with_immutables": true,
+  "executable_identical_metadata_differs": false,
+  "immutable_values_equal_own_address": true,
+  "sourcify": "exact_match"
+ },
+ {
+  "contract_dir": "VaultImpl_59844774_0xa7112c51e51355f10ce759c4cf0aab34981145be",
+  "address": "0xa7112c51e51355f10ce759c4cf0aab34981145be",
+  "byte_exact_with_immutables": true,
+  "executable_identical_metadata_differs": false,
+  "immutable_values_equal_own_address": true,
+  "sourcify": "exact_match"
+ },
+ {
+  "contract_dir": "VaultImpl_62127668_0x6c2d376fadda3d83da1ed9ad4d4c70670f776721",
+  "address": "0x6c2d376fadda3d83da1ed9ad4d4c70670f776721",
+  "byte_exact_with_immutables": false,
+  "executable_identical_metadata_differs": true,
+  "immutable_values_equal_own_address": true,
+  "sourcify": "match"
+ },
+ {
+  "contract_dir": "VaultImpl_62146530_0x9c95ab736785c17fddefec9b913e0db7dd6ec001",
+  "address": "0x9c95ab736785c17fddefec9b913e0db7dd6ec001",
+  "byte_exact_with_immutables": false,
+  "executable_identical_metadata_differs": true,
+  "immutable_values_equal_own_address": true,
+  "sourcify": "match"
+ },
+ {
+  "contract_dir": "VaultImpl_63150208_0xbdca0d314eceda76756e5c50a7b3cc850e358acd",
+  "address": "0xbdca0d314eceda76756e5c50a7b3cc850e358acd",
+  "byte_exact_with_immutables": false,
+  "executable_identical_metadata_differs": true,
+  "immutable_values_equal_own_address": true,
+  "sourcify": "match"
+ },
+ {
+  "contract_dir": "VaultImpl_66279679_0xe9f39a3d9946eb14bda1bc9d57c9c17510770588",
+  "address": "0xe9f39a3d9946eb14bda1bc9d57c9c17510770588",
+  "byte_exact_with_immutables": false,
+  "executable_identical_metadata_differs": true,
+  "immutable_values_equal_own_address": true,
+  "sourcify": "match"
+ },
+ {
+  "contract_dir": "VaultImpl_74325567_0x630cb31d3d09ce481b6b385d70cc343da19c4196",
+  "address": "0x630cb31d3d09ce481b6b385d70cc343da19c4196",
+  "byte_exact_with_immutables": false,
+  "executable_identical_metadata_differs": true,
+  "immutable_values_equal_own_address": true,
+  "sourcify": "match"
+ },
+ {
+  "contract_dir": "VaultImpl_74326264_0x2848025a3f5cade304899d1e63f52b42093d991b",
+  "address": "0x2848025a3f5cade304899d1e63f52b42093d991b",
+  "byte_exact_with_immutables": false,
+  "executable_identical_metadata_differs": true,
+  "immutable_values_equal_own_address": true,
+  "sourcify": "match"
+ },
+ {
+  "contract_dir": "VaultImpl_79686439_0x691eaafc324ac655af158b617109d9222a6268f9",
+  "address": "0x691eaafc324ac655af158b617109d9222a6268f9",
+  "byte_exact_with_immutables": false,
+  "executable_identical_metadata_differs": true,
+  "immutable_values_equal_own_address": true,
+  "sourcify": "match"
+ },
+ {
+  "contract_dir": "VaultImpl_83423651_0x2a12ef96e2283c7114a7a43f5bc56637f40cce8c",
+  "address": "0x2a12ef96e2283c7114a7a43f5bc56637f40cce8c",
+  "byte_exact_with_immutables": false,
+  "executable_identical_metadata_differs": true,
+  "immutable_values_equal_own_address": true,
+  "sourcify": "match"
+ },
+ {
+  "contract_dir": "YieldableSplitter_0x82adDDB761F775750F9e9b95F7779F3D6fcD7ed5",
+  "address": "0x82adddb761f775750f9e9b95f7779f3d6fcd7ed5",
+  "byte_exact_with_immutables": true,
+  "executable_identical_metadata_differs": false,
+  "immutable_values_equal_own_address": true,
+  "sourcify": "exact_match"
+ },
+ {
+  "contract_dir": "YieldableYES_0xDedeC5E7609dBe626065B3cF3861eC5B7DdAe066",
+  "address": "0xdedec5e7609dbe626065b3cf3861ec5b7ddae066",
+  "byte_exact_with_immutables": true,
+  "executable_identical_metadata_differs": false,
+  "immutable_values_equal_own_address": true,
+  "sourcify": "exact_match"
+ }
+]

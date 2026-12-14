@@ -1,0 +1,58 @@
+[
+ {
+  "label": "yieldable-treasury",
+  "recipient": "0x0baf38dc7fca07a58c64f657ffccb471da1de0a4",
+  "bps": 1800,
+  "active": true,
+  "totalPaid": 28366.1797932
+ },
+ {
+  "label": "vitruveo-treasury",
+  "recipient": "0x1900cf423cd5a69340a6482979dda0da29ce9093",
+  "bps": 2000,
+  "active": true,
+  "totalPaid": 32541.1611695
+ },
+ {
+  "label": "investment",
+  "recipient": "0xc43fa4f44e58c3e01e6148242ebdfdff920b02cc",
+  "bps": 2000,
+  "active": true,
+  "totalPaid": 31517.977548
+ },
+ {
+  "label": "support",
+  "recipient": "0xe42f3a5c4e0b73a026e70e65a17daf78f0e4e24c",
+  "bps": 1200,
+  "active": true,
+  "totalPaid": 18092.2396316
+ },
+ {
+  "label": "operations",
+  "recipient": "0x903df903cd3faffc32beaf78127ca5193dfcadce",
+  "bps": 500,
+  "active": true,
+  "totalPaid": 7879.494387
+ },
+ {
+  "label": "development",
+  "recipient": "0xbaccda0dd59d5121ed13c85c802dd03d12382a6e",
+  "bps": 500,
+  "active": true,
+  "totalPaid": 7879.494387
+ },
+ {
+  "label": "marketing",
+  "recipient": "0xdd0de6583e49e2a9890a0da010ec1036965f71f5",
+  "bps": 200,
+  "active": true,
+  "totalPaid": 3151.7977548
+ },
+ {
+  "label": "data",
+  "recipient": "0xa722cdbec2be4ce92b83f403e3924beb344afe5b",
+  "bps": 100,
+  "active": true,
+  "totalPaid": 1371.2621531
+ }
+]

@@ -1,0 +1,58 @@
+{
+ "Vault": [
+  [
+   "DEFAULT_ADMIN",
+   "deployer_2B4f",
+   "0x2B4fCc7a2b80ac4C0093C56F0Bd3023E3078A347"
+  ],
+  [
+   "DEFAULT_ADMIN",
+   "hardcoded_E1B8",
+   "0xE1B8dc9924f453c299d1a43Bd8A574FB41461555"
+  ],
+  [
+   "UPGRADER",
+   "deployer_2B4f",
+   "0x2B4fCc7a2b80ac4C0093C56F0Bd3023E3078A347"
+  ]
+ ],
+ "Splitter": [
+  [
+   "DEFAULT_ADMIN",
+   "deployer_2B4f",
+   "0x2B4fCc7a2b80ac4C0093C56F0Bd3023E3078A347"
+  ],
+  [
+   "DEFAULT_ADMIN",
+   "hardcoded_E1B8",
+   "0xE1B8dc9924f453c299d1a43Bd8A574FB41461555"
+  ],
+  [
+   "UPGRADER",
+   "deployer_2B4f",
+   "0x2B4fCc7a2b80ac4C0093C56F0Bd3023E3078A347"
+  ],
+  [
+   "YIELDABLE",
+   "Vault",
+   "0x0d252f554cC011D89416414b815d7707bB23cF14"
+  ]
+ ],
+ "YES": [
+  [
+   "DEFAULT_ADMIN",
+   "deployer_2B4f",
+   "0x2B4fCc7a2b80ac4C0093C56F0Bd3023E3078A347"
+  ],
+  [
+   "0x01",
+   "deployer_2B4f",
+   "0x2B4fCc7a2b80ac4C0093C56F0Bd3023E3078A347"
+  ],
+  [
+   "0x02",
+   "Vault",
+   "0x0d252f554cC011D89416414b815d7707bB23cF14"
+  ]
+ ]
+}
