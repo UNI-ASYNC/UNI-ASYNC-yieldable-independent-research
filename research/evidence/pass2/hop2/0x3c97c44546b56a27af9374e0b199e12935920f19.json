@@ -1,0 +1,8 @@
+{
+ "address": "0x3c97c44546b56a27af9374e0b199e12935920f19",
+ "label": "hop2",
+ "scan_from_block": 80705701,
+ "nonce_at_start": 0,
+ "nonce_now": 1,
+ "txs": []
+}
