@@ -1,0 +1,148 @@
+{
+ "priority_fee": "186463000000000",
+ "raw_input": "0x1e83409a000000000000000000000000bd48bcc0f11d851448ef99c2d8189934ce721bc3",
+ "result": "success",
+ "hash": "0x7f6e5073e8a32b789d3f7d08ccbce5a4ef07e65de4ba1bf8fdbadc74cd41d0d7",
+ "max_fee_per_gas": "1000000008",
+ "revert_reason": null,
+ "confirmation_duration": [
+  0,
+  5000.0
+ ],
+ "transaction_burnt_fee": "1305241",
+ "type": 2,
+ "token_transfers_overflow": false,
+ "confirmations": 918562,
+ "position": 0,
+ "max_priority_fee_per_gas": "1000000000",
+ "transaction_tag": null,
+ "created_contract": null,
+ "value": "0",
+ "from": {
+  "ens_domain_name": null,
+  "hash": "0xAC51c04Cb72A5D0F56D71Baf3E2F2B28e6426922",
+  "implementations": [],
+  "is_contract": false,
+  "is_scam": false,
+  "is_verified": false,
+  "metadata": null,
+  "name": null,
+  "private_tags": [],
+  "proxy_type": null,
+  "public_tags": [],
+  "watchlist_names": []
+ },
+ "gas_used": "186463",
+ "status": "ok",
+ "to": {
+  "ens_domain_name": null,
+  "hash": "0x24b0bb73c1d1a6EE11C48cDa1cE35be0F7811881",
+  "implementations": [
+   {
+    "address_hash": "0x2F3dC369705AdC23D4B6b84c75a57250fD3c2d20",
+    "name": "CoreStakeV2"
+   }
+  ],
+  "is_contract": true,
+  "is_scam": false,
+  "is_verified": true,
+  "metadata": null,
+  "name": "ERC1967Proxy",
+  "private_tags": [],
+  "proxy_type": "eip1967",
+  "public_tags": [],
+  "watchlist_names": []
+ },
+ "authorization_list": [],
+ "method": "claim",
+ "fee": {
+  "type": "actual",
+  "value": "186463001305241"
+ },
+ "actions": [],
+ "gas_limit": "194603",
+ "gas_price": "1000000007",
+ "decoded_input": {
+  "method_call": "claim(address account)",
+  "method_id": "1e83409a",
+  "parameters": [
+   {
+    "name": "account",
+    "type": "address",
+    "value": "0xbd48BCc0f11d851448Ef99c2D8189934cE721BC3"
+   }
+  ]
+ },
+ "token_transfers": [
+  {
+   "block_hash": "0x2061c3111e618469ebf82be95d2bd55db3b3d1da167d12f7e457c6ad12701408",
+   "block_number": 5052804,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x0000000000000000000000000000000000000000",
+    "implementations": [],
+    "is_contract": false,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": "unknown",
+    "public_tags": [],
+    "watchlist_names": []
+   },
+   "log_index": 0,
+   "method": null,
+   "timestamp": null,
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x24b0bb73c1d1a6EE11C48cDa1cE35be0F7811881",
+    "implementations": [
+     {
+      "address_hash": "0x2F3dC369705AdC23D4B6b84c75a57250fD3c2d20",
+      "name": "CoreStakeV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "ERC1967Proxy",
+    "private_tags": [],
+    "proxy_type": "eip1967",
+    "public_tags": [],
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xbd48BCc0f11d851448Ef99c2D8189934cE721BC3",
+    "circulating_market_cap": null,
+    "decimals": null,
+    "exchange_rate": null,
+    "holders_count": "0",
+    "icon_url": null,
+    "name": null,
+    "symbol": null,
+    "total_supply": null,
+    "type": "ERC-20",
+    "volume_24h": null
+   },
+   "total": {
+    "decimals": null,
+    "value": "50000000000000000000000000"
+   },
+   "transaction_hash": "0x7f6e5073e8a32b789d3f7d08ccbce5a4ef07e65de4ba1bf8fdbadc74cd41d0d7",
+   "type": "token_minting"
+  }
+ ],
+ "base_fee_per_gas": "7",
+ "timestamp": "2026-10-21T01:51:24.000000Z",
+ "nonce": 150027,
+ "historic_exchange_rate": null,
+ "transaction_types": [
+  "contract_call",
+  "token_transfer"
+ ],
+ "exchange_rate": null,
+ "block_number": 5052804,
+ "has_error_in_internal_transactions": false
+}
