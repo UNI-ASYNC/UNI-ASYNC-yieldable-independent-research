@@ -11,3 +11,5 @@ Read the third-pass evidence limitations before relying on any earlier figure. I
 - Original investigation reports describe their own evidence and methods; this publication has not independently rerun every script or transaction.
 
 The public release is incomplete: report cross-references to evidence may not resolve yet. No confidential conversation records, private repository history, or unlicensed third-party code bundles are included.
+
+18 December 2026 supplement: [four selected public native treasury transaction responses](NATIVE_TREASURY_RECHECK_2026-12-18.md). No change to original accounting or private identity attribution; BSC Safe configuration still requires independent verification.

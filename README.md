@@ -9,6 +9,7 @@ Independent public-source investigation of Yieldable's BNB Smart Chain smart con
 - [Third-pass evidence limitations and corrections](research/FINAL_EVIDENCE_LIMITATIONS.md)
 - [Acquisition consideration reconciliation](research/ACQUISITION_CONSIDERATION_RECONCILIATION.md)
 - [Treasury authorization report](research/TREASURY_AUTHORIZATION_REPORT.md)
+- [18 December public native treasury rechecks](research/NATIVE_TREASURY_RECHECK_2026-12-18.md)
 - [Publication notes](research/PUBLICATION_NOTES.md)
 - [Original sources and attribution](SOURCES.md)
 

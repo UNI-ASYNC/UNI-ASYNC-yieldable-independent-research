@@ -21,3 +21,6 @@ Batch 3 adds 4 public on-chain second-hop transaction evidence JSON files, prese
 Batch 4 adds 4 public on-chain second-hop transaction evidence JSON files, preserving original Git blob identifiers.
 
 Batch 5 adds 4 public on-chain second-hop transaction evidence JSON files, preserving original Git blob identifiers.
+
+
+18 December 2026 new public-source supplement (outside the original-workspace inventory and counts): `research/NATIVE_TREASURY_RECHECK_2026-12-18.md`, `research/evidence/2026-12-18/native-treasury-transaction-rechecks.json`, `research/scripts/verify_native_treasury_rechecks.py`. These are fresh selected transaction lookups, not original-workspace imports.
